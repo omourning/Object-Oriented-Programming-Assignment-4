@@ -14,7 +14,7 @@ public final class DeliveryPlan {
 	public DeliveryPlan(DeliveryRequest request, Creature courier, String sealedLabel, int priceInCoins) {
 		this.request = Objects.requireNonNull(request, "request must not be null");
 		this.courier = Objects.requireNonNull(courier, "courier must not be null");
-		this.sealedLabel = Objects.requireNonNull(sealedLabel, "request must not be null");
+		this.sealedLabel = Objects.requireNonNull(sealedLabel, sealedLabel);
 		if (priceInCoins < 0) {
 			throw new IllegalArgumentException("priceInCoins must not be negative");
 		}
@@ -38,6 +38,6 @@ public final class DeliveryPlan {
 	}
 
 	public String summary() {
-		return courier.name() + " delivers " + sealedLabel + " for " + priceInCoins + " coins ";
+		return courier.name() + " delivers " + sealedLabel + " for " + priceInCoins + " coins";
 	}
 }
