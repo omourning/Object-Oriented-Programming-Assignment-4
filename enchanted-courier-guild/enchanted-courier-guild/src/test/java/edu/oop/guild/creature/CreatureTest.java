@@ -56,3 +56,4 @@ class CreatureTest {
         return Stream.of(new CloudDragon(), new TunnelMole());
     }
 }
+
